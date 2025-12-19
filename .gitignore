@@ -1,0 +1,16 @@
+node_modules
+
+# CRA
+client/node_modules
+client/build
+
+# Server
+server/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
